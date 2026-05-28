@@ -14,6 +14,11 @@ I am a tech enthusiast passionate about hardware tinkering, custom OS modificati
 * **Systems:** macOS, Android, Linux, Windows
 * **Music:** Dead Division, FL Studio
 
+### 🔧 Upcoming Projects
+
+* **OpenCore/Hackintosh** Lenovo IdeaPad S540
+
+
 ---
 
 > *"Keeping legacy hardware alive, one config at a time"*
