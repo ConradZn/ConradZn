@@ -1,26 +1,31 @@
-### Hi there 👋  I'm Radek **aka ConradZn**
+### Hi there 👋 I'm Radek **aka ConradZn**
 
-I am a tech enthusiast passionate about hardware tinkering, custom OS modifications, and creative audio production.
+I am a tech enthusiast passionate about hardware tinkering, macOS utilities, custom OS modifications, and creative audio production.
 
 ### 🛠️ What I do
 
-* **Hackintoshing:** Specializing in OpenCore configurations for laptops (Toshiba, etc), focusing on Ventura+ support on legacy hardware
+* **Hackintoshing:** Building OpenCore EFI configurations for laptops (Lenovo IdeaPad S540, Toshiba Portégé Z30T-B), bringing modern macOS (up to Tahoe 26.x) to legacy and non-Apple hardware
+* **macOS Utilities & Tweaks:** Developing lightweight Swift apps, shell scripts, and zero-dependency system fixes for macOS and Hackintosh setups
 * **Android Development:** Custom ROM testing and modifications to extend device longevity
-* **Music Production:** Creating music tracks when I'm not compiling code
+* **Music Production:** Creating music tracks when I'm not tweaking configs or writing code
+
+### 🚀 Featured Projects
+
+* **[Aera](https://github.com/ConradZn/Aera)** – Zero-delay double-tap-to-drag for macOS & OpenCore (Windows Precision Touchpad style), written in Swift
+* **[MOIC – macOS Icon Changer](https://github.com/ConradZn/MOIC-macOS-Icon-Changer)** – Lightweight bash script to customize system app icons and the Finder Dock icon on macOS Big Sur+
+* **[macOS Bluetooth Wakeup Fix](https://github.com/ConradZn/GUIDE-macOS-Bluetooth-Wakeup-Fix-Hackintosh)** – Zero-dependency LaunchAgent fix for Hackintosh Bluetooth crashes & disconnects after boot/sleep (Full SIP & Tahoe ready)
+* **[Lenovo IdeaPad S540 OpenCore EFI](https://github.com/ConradZn/Lenovo-Ideapad-S540-OpenCore-EFI)** – OpenCore EFI configuration for running macOS Tahoe 26.x
+* **[Toshiba Portégé Z30T-B OpenCore EFI](https://github.com/ConradZn/Toshiba-Portege-Z30T-B-OpenCore-EFI)** – OpenCore EFI configuration for Toshiba Portégé Z30T-B
 
 ### 🔧 Technologies & Tools
 
-* **Bootloaders:** OpenCore
+* **Languages & Scripting:** Swift, Bash / Shell
+* **Bootloaders & macOS:** OpenCore, LaunchAgents
 * **Systems:** macOS, Android, Linux, Windows
 * **Music:** Dead Division, FL Studio
-
-### 🔧 Upcoming Projects
-
-* **OpenCore/Hackintosh** Lenovo IdeaPad S540
-
 
 ---
 
 > *"Keeping legacy hardware alive, one config at a time"*
 
-**[View My Repositories](https://www.google.com/search?q=https://github.com/ConradZn%3Ftab%3Drepositories)**
+**[View My Repositories](https://github.com/ConradZn?tab=repositories)**
