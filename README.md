@@ -10,28 +10,36 @@ Every native macOS app I build shares **PrismUI** — my personal design languag
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png" width="84" alt="Aera icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png" width="84" height="84" alt="Aera icon" /><br/>
         <strong>Aera</strong>
       </a><br/>
-      <sub>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads (Windows Precision style)</sub><br/><br/>
+      <sub>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ConradZn/LenSMC">
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png" width="84" height="84" alt="LenSMC icon" /><br/>
+        <strong>LenSMC</strong>
+      </a><br/>
+      <sub>Custom LenSMC.kext &amp; Lenovo companion app with instant HUD</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ConradZn/Glyph">
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png" width="84" height="84" alt="Glyph icon" /><br/>
+        <strong>Glyph</strong>
+      </a><br/>
+      <sub>Native macOS icon customizer for SIP-safe &amp; SSV System mode</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <a href="https://conradzn.github.io/Aera/">Website</a> · <a href="https://github.com/ConradZn/Aera/releases">Download</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png" width="84" alt="LenSMC icon" /><br/>
-        <strong>LenSMC</strong>
-      </a><br/>
-      <sub>Custom <code>LenSMC.kext</code> + native Lenovo companion app (65+ models, DYTC thermal, battery &amp; instant HUD)</sub><br/><br/>
       <a href="https://conradzn.github.io/LenSMC/">Website</a> · <a href="https://github.com/ConradZn/LenSMC/releases">Download</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png" width="84" alt="Glyph icon" /><br/>
-        <strong>Glyph</strong>
-      </a><br/>
-      <sub>Native macOS icon customizer — SIP-safe apps/folders/Dock launchers &amp; full SSV System + Finder mode</sub><br/><br/>
       <a href="https://conradzn.github.io/Glyph/">Website</a> · <a href="https://github.com/ConradZn/Glyph/releases">Download</a>
     </td>
   </tr>
