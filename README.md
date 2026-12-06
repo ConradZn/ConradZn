@@ -1,36 +1,75 @@
 ### Hi there 👋 I'm Radek **aka ConradZn**
 
-I am a tech enthusiast passionate about hardware tinkering, macOS utilities, audio DSP, custom OS modifications, and creative audio production.
+I am a tech enthusiast and developer passionate about native macOS utilities, hardware tinkering, kernel/OpenCore engineering, audio DSP, custom OS modifications, and creative audio production.
+
+---
+
+### ✦ PrismUI — My Visual Identity & macOS Suite
+
+Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: obsidian Bento dashboards, macOS Tahoe Liquid Glass violet icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/ConradZn/Aera">
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png" width="84" alt="Aera icon" /><br/>
+        <strong>Aera</strong>
+      </a><br/>
+      <sub>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads (Windows Precision style)</sub><br/><br/>
+      <a href="https://conradzn.github.io/Aera/">Website</a> · <a href="https://github.com/ConradZn/Aera/releases">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/ConradZn/LenSMC">
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png" width="84" alt="LenSMC icon" /><br/>
+        <strong>LenSMC</strong>
+      </a><br/>
+      <sub>Custom <code>LenSMC.kext</code> + native Lenovo companion app (65+ models, DYTC thermal, battery &amp; instant HUD)</sub><br/><br/>
+      <a href="https://conradzn.github.io/LenSMC/">Website</a> · <a href="https://github.com/ConradZn/LenSMC/releases">Download</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/ConradZn/Glyph">
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png" width="84" alt="Glyph icon" /><br/>
+        <strong>Glyph</strong>
+      </a><br/>
+      <sub>Native macOS icon customizer — SIP-safe apps/folders/Dock launchers &amp; full SSV System + Finder mode</sub><br/><br/>
+      <a href="https://conradzn.github.io/Glyph/">Website</a> · <a href="https://github.com/ConradZn/Glyph/releases">Download</a>
+    </td>
+  </tr>
+</table>
+
+---
 
 ### 🛠️ What I do
 
-* **Audio Tech & Music Production:** Building **[PLOMA Studio](https://ploma.studio)** (browser-native 64-bit audio mastering & AI track rescue) and creating music tracks
-* **Hackintoshing:** Building OpenCore EFI configurations for laptops (Lenovo IdeaPad S540, Toshiba Portégé Z30T-B), bringing modern macOS (up to Tahoe 26.x) to legacy and non-Apple hardware
-* **macOS Utilities & Tweaks:** Developing lightweight Swift apps, shell scripts, and zero-dependency system fixes for macOS and Hackintosh setups
+* **macOS Apps & PrismUI Identity:** Designing and shipping zero-dependency native SwiftUI/AppKit utilities and C++ IOKit drivers tailored for modern macOS (up to Tahoe 26.x)
+* **Audio Tech & Music Production:** Building **[PLOMA Studio](https://ploma.studio)** (browser-native 64-bit audio mastering & AI track rescue) and producing music
+* **Hackintoshing & Kernel Tweaks:** Maintaining OpenCore EFI builds for laptops (Lenovo IdeaPad S540, Toshiba Portégé Z30T-B) and low-level ACPI/IOKit fixes that bring modern macOS to non-Apple hardware
 * **Android Development:** Custom ROM testing and modifications to extend device longevity
 
 ### 🚀 Featured Projects
 
 * **[PLOMA Studio](https://ploma.studio)** – Browser-native 64-bit DSP audio mastering & AI track rescue platform running 100% locally via Web Audio / WASM / WebGPU (zero uploads)
-* **[Aera](https://github.com/ConradZn/Aera)** – Zero-delay double-tap-to-drag for macOS & OpenCore (Windows Precision Touchpad style), written in Swift
-* **[MOIC – macOS Icon Changer](https://github.com/ConradZn/MOIC-macOS-Icon-Changer)** – Lightweight bash script to customize system app icons and the Finder Dock icon on macOS Big Sur+
+* **[Aera](https://github.com/ConradZn/Aera)** – Zero-delay double-tap-to-drag for macOS & OpenCore (Windows Precision Touchpad style), built with **PrismUI**
+* **[LenSMC](https://github.com/ConradZn/LenSMC)** – Native Lenovo control suite (`LenSMC.app` + custom `LenSMC.kext`) with Conservation Mode, Rapid Charge, DYTC thermal control, FnLock, and instant localized HUD, built with **PrismUI**
+* **[Glyph](https://github.com/ConradZn/Glyph)** – Native macOS icon customizer with Auto Squircle Builder, SIP-safe Dock launchers, and full SSV System/Finder icon replacement, built with **PrismUI**
 * **[macOS Bluetooth Wakeup Fix](https://github.com/ConradZn/GUIDE-macOS-Bluetooth-Wakeup-Fix-Hackintosh)** – Zero-dependency LaunchAgent fix for Hackintosh Bluetooth crashes & disconnects after boot/sleep (Full SIP & Tahoe ready)
 * **[Lenovo IdeaPad S540 OpenCore EFI](https://github.com/ConradZn/Lenovo-Ideapad-S540-OpenCore-EFI)** – OpenCore EFI configuration for running macOS Tahoe 26.x
 * **[Toshiba Portégé Z30T-B OpenCore EFI](https://github.com/ConradZn/Toshiba-Portege-Z30T-B-OpenCore-EFI)** – OpenCore EFI configuration for Toshiba Portégé Z30T-B
 
 ### 🔧 Technologies & Tools
 
-* **Languages & Scripting:** Swift, Bash / Shell
+* **Languages & Frameworks:** Swift, SwiftUI, AppKit, C++ / IOKit (macOS KEXTs), Bash / Shell
+* **Design Identity:** **PrismUI** (ConradZn Identity) — Obsidian Bento UI & Tahoe Liquid Glass iconography
 * **Audio & Web DSP:** Web Audio, WASM, WebGPU
-* **Bootloaders & macOS:** OpenCore, LaunchAgents
-* **Systems:** macOS, Android, Linux, Windows
+* **Bootloaders & macOS:** OpenCore, ACPI / SSDT, LaunchAgents, SSV & SIP tooling
+* **Systems:** macOS (Tahoe 26.x), Android, Linux, Windows
 * **Music:** PLOMA Studio, Dead Division, FL Studio
 
 ---
 
-> *"Keeping legacy hardware alive, one config at a time"*
+> *"Keeping legacy hardware alive, one config at a time — crafted with native precision and PrismUI."*
 
-**[PLOMA Studio](https://ploma.studio)** · **[View My Repositories](https://github.com/ConradZn?tab=repositories)**
+**[PLOMA Studio](https://ploma.studio)** · **[Aera](https://conradzn.github.io/Aera/)** · **[LenSMC](https://conradzn.github.io/LenSMC/)** · **[Glyph](https://conradzn.github.io/Glyph/)** · **[View My Repositories](https://github.com/ConradZn?tab=repositories)**
 
 ---
 
