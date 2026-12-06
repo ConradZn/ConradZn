@@ -1,16 +1,17 @@
 ### Hi there 👋 I'm Radek **aka ConradZn**
 
-I am a tech enthusiast passionate about hardware tinkering, macOS utilities, custom OS modifications, and creative audio production.
+I am a tech enthusiast passionate about hardware tinkering, macOS utilities, audio DSP, custom OS modifications, and creative audio production.
 
 ### 🛠️ What I do
 
+* **Audio Tech & Music Production:** Building **[PLOMA Studio](https://ploma.studio)** (browser-native 64-bit audio mastering & AI track rescue) and creating music tracks
 * **Hackintoshing:** Building OpenCore EFI configurations for laptops (Lenovo IdeaPad S540, Toshiba Portégé Z30T-B), bringing modern macOS (up to Tahoe 26.x) to legacy and non-Apple hardware
 * **macOS Utilities & Tweaks:** Developing lightweight Swift apps, shell scripts, and zero-dependency system fixes for macOS and Hackintosh setups
 * **Android Development:** Custom ROM testing and modifications to extend device longevity
-* **Music Production:** Creating music tracks when I'm not tweaking configs or writing code
 
 ### 🚀 Featured Projects
 
+* **[PLOMA Studio](https://ploma.studio)** – Browser-native 64-bit DSP audio mastering & AI track rescue platform running 100% locally via Web Audio / WASM / WebGPU (zero uploads)
 * **[Aera](https://github.com/ConradZn/Aera)** – Zero-delay double-tap-to-drag for macOS & OpenCore (Windows Precision Touchpad style), written in Swift
 * **[MOIC – macOS Icon Changer](https://github.com/ConradZn/MOIC-macOS-Icon-Changer)** – Lightweight bash script to customize system app icons and the Finder Dock icon on macOS Big Sur+
 * **[macOS Bluetooth Wakeup Fix](https://github.com/ConradZn/GUIDE-macOS-Bluetooth-Wakeup-Fix-Hackintosh)** – Zero-dependency LaunchAgent fix for Hackintosh Bluetooth crashes & disconnects after boot/sleep (Full SIP & Tahoe ready)
@@ -20,12 +21,13 @@ I am a tech enthusiast passionate about hardware tinkering, macOS utilities, cus
 ### 🔧 Technologies & Tools
 
 * **Languages & Scripting:** Swift, Bash / Shell
+* **Audio & Web DSP:** Web Audio, WASM, WebGPU
 * **Bootloaders & macOS:** OpenCore, LaunchAgents
 * **Systems:** macOS, Android, Linux, Windows
-* **Music:** Dead Division, FL Studio
+* **Music:** PLOMA Studio, Dead Division, FL Studio
 
 ---
 
 > *"Keeping legacy hardware alive, one config at a time"*
 
-**[View My Repositories](https://github.com/ConradZn?tab=repositories)**
+**[PLOMA Studio](https://ploma.studio)** · **[View My Repositories](https://github.com/ConradZn?tab=repositories)**
