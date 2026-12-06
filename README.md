@@ -31,3 +31,9 @@ I am a tech enthusiast passionate about hardware tinkering, macOS utilities, aud
 > *"Keeping legacy hardware alive, one config at a time"*
 
 **[PLOMA Studio](https://ploma.studio)** · **[View My Repositories](https://github.com/ConradZn?tab=repositories)**
+
+---
+
+<p align="center">
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20ConradZn-9E3CE8?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" /></a>
+</p>
