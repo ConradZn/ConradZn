@@ -6,7 +6,7 @@ I am a tech enthusiast and developer passionate about native macOS utilities, ha
 
 ### ✦ PrismUI — My Visual Identity & macOS Suite
 
-Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: obsidian Bento dashboards, monochrome obsidian & brushed silver chrome icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
+Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: minimalist dark Bento dashboards, monochrome dark & brushed silver chrome icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
 
 <table>
   <tr>
@@ -67,7 +67,7 @@ Every native macOS app I build shares **PrismUI** — my personal design languag
 ### 🔧 Technologies & Tools
 
 * **Languages & Frameworks:** Swift, SwiftUI, AppKit, C++ / IOKit (macOS KEXTs), Bash / Shell
-* **Design Identity:** **PrismUI** (ConradZn Identity) — Obsidian Bento UI & Tahoe Liquid Glass iconography
+* **Design Identity:** **PrismUI** (ConradZn Identity) — Minimalist Dark Bento UI & brushed silver chrome iconography
 * **Audio & Web DSP:** Web Audio, WASM, WebGPU
 * **Bootloaders & macOS:** OpenCore, ACPI / SSDT, LaunchAgents, SSV & SIP tooling
 * **Systems:** macOS (Tahoe 26.x), Android, Linux, Windows
