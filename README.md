@@ -6,7 +6,7 @@ I am a tech enthusiast and developer passionate about native macOS utilities, ha
 
 ### ✦ PrismUI — My Visual Identity & macOS Suite
 
-Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: obsidian Bento dashboards, macOS Tahoe Liquid Glass violet icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
+Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: obsidian Bento dashboards, monochrome obsidian & brushed silver chrome icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
 
 <table>
   <tr>
@@ -82,5 +82,5 @@ Every native macOS app I build shares **PrismUI** — my personal design languag
 ---
 
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20ConradZn-9E3CE8?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20ConradZn-D4D4D8?style=for-the-badge&logo=buy-me-a-coffee&logoColor=09090B" alt="Buy Me a Coffee" /></a>
 </p>
