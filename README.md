@@ -6,27 +6,27 @@ I am a tech enthusiast and developer passionate about native macOS utilities, ha
 
 ### ✦ PrismUI — My Visual Identity & macOS Suite
 
-Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: minimalist dark Bento dashboards, monochrome dark & brushed silver chrome icons marked with `✦`, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
+Every native macOS app I build shares **PrismUI** — my personal design language and visual identity: minimalist dark Bento dashboards, bespoke 3D macOS graphite & brushed chrome icons, floating pill navigation, zero-dependency Swift/SwiftUI performance, and multi-language localization (`EN · CS · SK · DE · ES · IT`).
 
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png" width="84" height="84" alt="Aera icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=3d2" width="84" height="84" alt="Aera icon" /><br/>
         <strong>Aera</strong>
       </a><br/>
       <sub>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png" width="84" height="84" alt="LenSMC icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d2" width="84" height="84" alt="LenSMC icon" /><br/>
         <strong>LenSMC</strong>
       </a><br/>
       <sub>Custom LenSMC.kext &amp; Lenovo companion app with instant HUD</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png" width="84" height="84" alt="Glyph icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d2" width="84" height="84" alt="Glyph icon" /><br/>
         <strong>Glyph</strong>
       </a><br/>
       <sub>Native macOS icon customizer for SIP-safe &amp; SSV System mode</sub>
@@ -67,7 +67,7 @@ Every native macOS app I build shares **PrismUI** — my personal design languag
 ### 🔧 Technologies & Tools
 
 * **Languages & Frameworks:** Swift, SwiftUI, AppKit, C++ / IOKit (macOS KEXTs), Bash / Shell
-* **Design Identity:** **PrismUI** (ConradZn Identity) — Minimalist Dark Bento UI & brushed silver chrome iconography
+* **Design Identity:** **PrismUI** (ConradZn Identity) — Minimalist Dark Bento UI & 3D macOS graphite/chrome iconography
 * **Audio & Web DSP:** Web Audio, WASM, WebGPU
 * **Bootloaders & macOS:** OpenCore, ACPI / SSDT, LaunchAgents, SSV & SIP tooling
 * **Systems:** macOS (Tahoe 26.x), Android, Linux, Windows
