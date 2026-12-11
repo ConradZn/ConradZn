@@ -10,21 +10,21 @@ Radek · Prague. Building native macOS utilities, kernel/OpenCore drivers, and b
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=3d2" width="80" height="80" alt="Aera icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=3d3" width="80" height="80" alt="Aera icon" /><br/>
         <strong>Aera</strong>
       </a><br/>
       <sub>0 ms double-tap-to-drag for Apple &amp; OpenCore touchpads</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d2" width="80" height="80" alt="LenSMC icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d3" width="80" height="80" alt="LenSMC icon" /><br/>
         <strong>LenSMC</strong>
       </a><br/>
       <sub><code>LenSMC.kext</code> &amp; Lenovo hardware companion with localized HUD</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d2" width="80" height="80" alt="Glyph icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d3" width="80" height="80" alt="Glyph icon" /><br/>
         <strong>Glyph</strong>
       </a><br/>
       <sub>macOS icon customizer for SIP-enabled &amp; SSV System mode</sub>
@@ -43,7 +43,7 @@ Radek · Prague. Building native macOS utilities, kernel/OpenCore drivers, and b
   </tr>
 </table>
 
-<sub>Shared design language — <strong>PrismUI</strong>: monochrome obsidian surfaces, brushed-silver accents, standalone Swift/SwiftUI binaries, and 6-language localization (<code>EN · CS · SK · DE · ES · IT</code>).</sub>
+<sub>Shared design language — <strong>PrismUI v3</strong>: midnight obsidian surfaces, fine-grain spectral light dispersion (ice-cyan, iris-violet, warm peach), standalone Swift/SwiftUI binaries, and 6-language localization (<code>EN · CS · SK · DE · ES · IT</code>).</sub>
 
 ---
 
@@ -69,5 +69,5 @@ Radek · Prague. Building native macOS utilities, kernel/OpenCore drivers, and b
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=1" width="760" alt="Support ConradZn on Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=3" width="760" alt="Support ConradZn on Buy Me a Coffee" /></a>
 </p>
