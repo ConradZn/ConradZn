@@ -1,6 +1,4 @@
-<p align="left">
-  <img src="assets/avatar-c.png?v=7" width="76" height="76" alt="ConradZn monogram" align="left" style="margin-right: 16px;" />
-</p>
+
 
 ## Hi, I'm Radek (**ConradZn**)
 
