@@ -1,6 +1,6 @@
-### ConradZn
+### ConradZn Official GitHub
 
-Radek · Prague. Building native macOS utilities, kernel/OpenCore drivers, and browser-native audio DSP.
+Radley · Prague. Building native macOS utilities, kernel/OpenCore drivers, and browser-native audio DSP.
 
 ---
 
