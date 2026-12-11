@@ -4,8 +4,6 @@
 
 Prague-based developer and audio tinkerer focused on native macOS utilities, kernel & OpenCore engineering, browser-native 64-bit audio DSP, and music production.
 
-<br clear="left"/>
-
 ---
 
 ## ✦ PrismUI v3 — Visual Identity & macOS Suite
