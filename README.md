@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="assets/avatar-c.png?v=5" width="76" height="76" alt="ConradZn monogram" align="left" style="margin-right: 16px;" />
+  <img src="assets/avatar-c.png?v=6" width="76" height="76" alt="ConradZn monogram" align="left" style="margin-right: 16px;" />
 </p>
 
 ## Hi, I'm Radek (**ConradZn**)
@@ -94,5 +94,5 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=5" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=6" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
 </p>
