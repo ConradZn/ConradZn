@@ -1,6 +1,6 @@
 
 
-## Hi, I'm Radek (**ConradZn**)
+## Hi, I'm Radley (**ConradZn**)
 
 Prague-based developer and audio tinkerer focused on native macOS utilities, kernel & OpenCore engineering, browser-native 64-bit audio DSP, and music production.
 
