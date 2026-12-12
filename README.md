@@ -12,14 +12,14 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Moshi">
-        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png" width="92" height="92" alt="Moshi icon" /><br/><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Moshi icon" /><br/><br/>
         <strong>Moshi</strong>
       </a>
       <p>Lightweight floating app launcher for macOS. Fast GPU animations, Light &amp; Dark mode, no Dock dot or menu bar clutter.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Veil">
-        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png" width="92" height="92" alt="Veil icon" /><br/><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Veil icon" /><br/><br/>
         <strong>Veil</strong>
       </a>
       <p>Hide stubborn menu bar icons with a checkbox (zero gaps) and make the macOS 12–15 menu bar transparent.</p>
@@ -53,7 +53,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="Aera icon" /><br/><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Aera icon" /><br/><br/>
         <strong>Aera</strong>
       </a>
       <p>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads — instant 0 ms release in the style of Windows Precision Touchpad.</p>
