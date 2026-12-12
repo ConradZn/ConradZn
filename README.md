@@ -11,24 +11,30 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/Moshi">
-        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Moshi icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/Moshi">
+        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Moshi icon" /><br/>
         <strong>Moshi</strong>
       </a>
+      </p>
       <p>Lightweight floating app launcher for macOS. Fast GPU animations, Light &amp; Dark mode, no Dock dot or menu bar clutter.</p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/Veil">
-        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Veil icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/Veil">
+        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Veil icon" /><br/>
         <strong>Veil</strong>
       </a>
+      </p>
       <p>Hide stubborn menu bar icons with a checkbox (zero gaps) and make the macOS 12–15 menu bar transparent.</p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="Glyph icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/Glyph">
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="Glyph icon" /><br/>
         <strong>Glyph</strong>
       </a>
+      </p>
       <p>Native macOS icon customizer with Classic &amp; macOS 26/27 squircle shapes, SIP-safe Dock launchers, and 1-click SSV system &amp; bulk packs.</p>
     </td>
   </tr>
@@ -45,24 +51,30 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/SharpScaler">
-        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-1024.png?v=3d6" width="92" height="92" alt="SharpScaler icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/SharpScaler">
+        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-1024.png?v=3d6" width="92" height="92" alt="SharpScaler icon" /><br/>
         <strong>SharpScaler</strong>
       </a>
+      </p>
       <p>Lilu plugin (<code>SharpScaler.kext</code>) and native app for live Intel Pipe Scaler filters and single-pass 2× Retina HiDPI on Intel iGPUs.</p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Aera icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/Aera">
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Aera icon" /><br/>
         <strong>Aera</strong>
       </a>
+      </p>
       <p>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads — instant 0 ms release in the style of Windows Precision Touchpad.</p>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="LenSMC icon" /><br/><br/>
+      <p>
+        <a href="https://github.com/ConradZn/LenSMC">
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="LenSMC icon" /><br/>
         <strong>LenSMC</strong>
       </a>
+      </p>
       <p>Custom <code>LenSMC.kext</code> and native Lenovo companion app for Battery Conservation, Rapid Charge, DYTC thermals, FnLock, and hardware HUD.</p>
     </td>
   </tr>
