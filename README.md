@@ -93,6 +93,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 ## Featured Projects
 
 - **[PLOMA Studio](https://ploma.studio)** — Browser-native 64-bit audio mastering, 44.1 kHz WebGPU neural resynthesis, and AI track rescue with instant 24-bit WAV export and zero cloud uploads.
+- **[PrismTV](https://github.com/ConradZn/PrismTV)** — Standalone Liquid Glass home launcher for Google TV & Android TV with a 6-app concentric dock, auto-hiding top bar, and optional 1080p rotating TMDB trailers at 60 fps.
 - **[Moshi](https://github.com/ConradZn/Moshi)** — Fast floating app launcher for macOS with live folder watching, Light/Dark mode, and smooth 60 FPS scrolling.
 - **[Veil](https://github.com/ConradZn/Veil)** — Checkbox menu bar icon hider with zero empty gaps and a true Retina transparent menu bar for macOS 12–15 Sequoia.
 - **[SharpScaler](https://github.com/ConradZn/SharpScaler)** — Live Intel Pipe Scaler filter/geometry switching (`SharpScaler.kext`) and native 2× HiDPI scaling for Skylake–Ice Lake iGPUs.
@@ -118,6 +119,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 
 <p align="center">
   <strong><a href="https://ploma.studio">PLOMA Studio</a></strong> ·
+  <strong><a href="https://github.com/ConradZn/PrismTV">PrismTV</a></strong> ·
   <strong><a href="https://conradzn.github.io/Moshi/">Moshi</a></strong> ·
   <strong><a href="https://conradzn.github.io/Veil/">Veil</a></strong> ·
   <strong><a href="https://conradzn.github.io/Glyph/">Glyph</a></strong> ·
