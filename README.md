@@ -71,7 +71,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=7" width="92" height="92" alt="LenSMC icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=8" width="92" height="92" alt="LenSMC icon" /><br/>
         <strong>LenSMC</strong>
       </a>
       </p>
