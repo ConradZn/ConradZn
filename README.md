@@ -4,9 +4,9 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 
 ---
 
-## ✦ PrismUI — macOS Suite
+## ✦ Native macOS — macOS Suite
 
-**PrismUI** is the shared design system behind my native macOS apps and project pages: deep obsidian surfaces (`#08090C`), pure-white macOS 27 dark-tile iconography with subtle ice-blue and warm amber light accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
+**Native macOS** is the shared design system behind my native macOS apps and project pages: deep obsidian surfaces (`#08090C`), pure-white macOS 27 dark-tile iconography with subtle ice-blue and warm amber light accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
 
 <table>
   <tr>
