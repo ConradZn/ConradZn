@@ -6,14 +6,14 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 
 ## ✦ PrismUI — macOS Suite
 
-**PrismUI** is the shared design system behind my native macOS apps and project pages: deep obsidian surfaces (`#08090C`), machined silver iconography with subtle ice-blue and warm amber light accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
+**PrismUI** is the shared design system behind my native macOS apps and project pages: deep obsidian surfaces (`#08090C`), pure-white macOS 27 dark-tile iconography with subtle ice-blue and warm amber light accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
 
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Moshi">
-        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Moshi icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-1024.png?v=7" width="92" height="92" alt="Moshi icon" /><br/>
         <strong>Moshi</strong>
       </a>
       </p>
@@ -22,7 +22,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Veil">
-        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Veil icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-1024.png?v=7" width="92" height="92" alt="Veil icon" /><br/>
         <strong>Veil</strong>
       </a>
       </p>
@@ -31,7 +31,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="Glyph icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-1024.png?v=7" width="92" height="92" alt="Glyph icon" /><br/>
         <strong>Glyph</strong>
       </a>
       </p>
@@ -53,7 +53,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/SharpScaler">
-        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-1024.png?v=3d6" width="92" height="92" alt="SharpScaler icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-1024.png?v=7" width="92" height="92" alt="SharpScaler icon" /><br/>
         <strong>SharpScaler</strong>
       </a>
       </p>
@@ -62,7 +62,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=6" width="92" height="92" alt="Aera icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-1024.png?v=7" width="92" height="92" alt="Aera icon" /><br/>
         <strong>Aera</strong>
       </a>
       </p>
@@ -71,7 +71,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=3d5" width="92" height="92" alt="LenSMC icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-1024.png?v=7" width="92" height="92" alt="LenSMC icon" /><br/>
         <strong>LenSMC</strong>
       </a>
       </p>
