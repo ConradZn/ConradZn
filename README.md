@@ -6,7 +6,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 
 ## ✦ Prism Design — macOS Suite
 
-**Prism Design** is the shared visual language behind my native macOS apps and project pages: matte obsidian surfaces (`#090909`), pure-white macOS 27 dark-tile iconography, Geist typography with subtle ice-blue and warm-amber text accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
+**Prism Design** is the shared visual language behind my native macOS apps and project pages: matte obsidian surfaces (`#090909`), pure-white macOS 27 dark-tile iconography, Geist typography with subtle Pearl Opal refraction accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
 
 <table>
   <tr>
@@ -142,5 +142,5 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=7" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=10" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
 </p>
