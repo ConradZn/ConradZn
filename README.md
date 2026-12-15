@@ -13,7 +13,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Moshi">
-        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-macos.png?v=14" width="108" height="108" alt="Moshi icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="Moshi icon" /></picture><br/>
         <strong>Moshi</strong>
       </a>
       </p>
@@ -22,7 +22,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Veil">
-        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-macos.png?v=14" width="108" height="108" alt="Veil icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="Veil icon" /></picture><br/>
         <strong>Veil</strong>
       </a>
       </p>
@@ -31,7 +31,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-macos.png?v=14" width="108" height="108" alt="Glyph icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="Glyph icon" /></picture><br/>
         <strong>Glyph</strong>
       </a>
       </p>
@@ -53,7 +53,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/SharpScaler">
-        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-macos.png?v=14" width="108" height="108" alt="SharpScaler icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="SharpScaler icon" /></picture><br/>
         <strong>SharpScaler</strong>
       </a>
       </p>
@@ -62,7 +62,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-macos.png?v=14" width="108" height="108" alt="Aera icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="Aera icon" /></picture><br/>
         <strong>Aera</strong>
       </a>
       </p>
@@ -71,7 +71,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-macos.png?v=14" width="108" height="108" alt="LenSMC icon" /><br/>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-macos-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-macos-light.png?v=15" width="108" height="108" alt="LenSMC icon" /></picture><br/>
         <strong>LenSMC</strong>
       </a>
       </p>
@@ -142,5 +142,5 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=14" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner-dark.png?v=15" /><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner-light.png?v=15" width="820" alt="Support ConradZn on Buy Me a Coffee" /></picture></a>
 </p>
