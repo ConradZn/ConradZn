@@ -53,7 +53,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
     <td align="center" valign="top" width="33%">
       <p>
         <a href="https://github.com/ConradZn/Skalea">
-        <img src="https://raw.githubusercontent.com/ConradZn/Skalea/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Skalea icon" /><br/>
+        <img src="https://raw.githubusercontent.com/ConradZn/Skalea/main/assets/icon-macos.png?v=17" width="92" height="92" alt="Skalea icon" /><br/>
         <strong>Skalea</strong>
       </a>
       </p>
