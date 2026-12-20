@@ -52,12 +52,12 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
   <tr>
     <td align="center" valign="top" width="33%">
       <p>
-        <a href="https://github.com/ConradZn/SharpScaler">
-        <img src="https://raw.githubusercontent.com/ConradZn/SharpScaler/main/assets/icon-macos.png?v=16" width="92" height="92" alt="SharpScaler icon" /><br/>
-        <strong>SharpScaler</strong>
+        <a href="https://github.com/ConradZn/Skalea">
+        <img src="https://raw.githubusercontent.com/ConradZn/Skalea/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Skalea icon" /><br/>
+        <strong>Skalea</strong>
       </a>
       </p>
-      <p>Lilu plugin (<code>SharpScaler.kext</code>) and native app for live Intel Pipe Scaler filters and single-pass 2× Retina HiDPI on Intel iGPUs.</p>
+      <p>First and only open-source Lilu kext (<code>Skalea.kext</code>) &amp; native app for true 1:1 non-Retina fractional HiDPI (1.125×–1.75×) with zero 2× upscaling.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <p>
@@ -80,7 +80,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://conradzn.github.io/SharpScaler/">Website</a> · <a href="https://github.com/ConradZn/SharpScaler/releases">Download</a>
+      <a href="https://conradzn.github.io/Skalea/">Website</a> · <a href="https://github.com/ConradZn/Skalea/releases">Download</a>
     </td>
     <td align="center" width="33%">
       <a href="https://conradzn.github.io/Aera/">Website</a> · <a href="https://github.com/ConradZn/Aera/releases">Download</a>
@@ -108,7 +108,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
 - **[PrismTV](https://github.com/ConradZn/PrismTV)** — Standalone Liquid Glass home launcher for Google TV & Android TV with a 6-app concentric dock, auto-hiding top bar, and optional 1080p rotating TMDB trailers at 60 fps.
 - **[Moshi](https://github.com/ConradZn/Moshi)** — Fast floating app launcher for macOS with live folder watching, Light/Dark mode, and smooth 60 FPS scrolling.
 - **[Veil](https://github.com/ConradZn/Veil)** — Checkbox menu bar icon hider with zero empty gaps and a true Retina transparent menu bar for macOS 12–15 Sequoia.
-- **[SharpScaler](https://github.com/ConradZn/SharpScaler)** — Live Intel Pipe Scaler filter/geometry switching (`SharpScaler.kext`) and native 2× HiDPI scaling for Skylake–Ice Lake iGPUs.
+- **[Skalea](https://github.com/ConradZn/Skalea)** — The first and only open-source Lilu kext (`Skalea.kext`) in the Hackintosh community for true 1:1 native-framebuffer fractional HiDPI scaling (`1.125×–1.75×`) with zero 2× upscaling.
 - **[Glyph](https://github.com/ConradZn/Glyph)** — Fast icon customization for apps, folders, external drives, SIP-safe Apple Dock wrappers, SSV bulk icon packs, and system app cleanup.
 - **[Aera](https://github.com/ConradZn/Aera)** — Eliminates macOS's sticky ~500 ms drag-release delay on Apple and OpenCore touchpads, with linear cursor curves.
 - **[LenSMC](https://github.com/ConradZn/LenSMC)** — Lenovo hardware control suite (`LenSMC.app` + `LenSMC.kext`) with 65+ model detection and localized on-screen hardware overlays.
@@ -135,7 +135,7 @@ Prague-based developer and audio tinkerer focused on native macOS utilities, ker
   <strong><a href="https://conradzn.github.io/Moshi/">Moshi</a></strong> ·
   <strong><a href="https://conradzn.github.io/Veil/">Veil</a></strong> ·
   <strong><a href="https://conradzn.github.io/Glyph/">Glyph</a></strong> ·
-  <strong><a href="https://conradzn.github.io/SharpScaler/">SharpScaler</a></strong> ·
+  <strong><a href="https://conradzn.github.io/Skalea/">Skalea</a></strong> ·
   <strong><a href="https://conradzn.github.io/Aera/">Aera</a></strong> ·
   <strong><a href="https://conradzn.github.io/LenSMC/">LenSMC</a></strong> ·
   <strong><a href="https://github.com/ConradZn?tab=repositories">All Repositories</a></strong>
