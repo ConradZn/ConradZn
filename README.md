@@ -1,146 +1,100 @@
-## Hi, I'm Radley (**ConradZn**)
+<p align="center">
+  <img src="./assets/avatar-c.png" width="68" height="68" alt="ConradZn" />
+</p>
 
-Prague-based developer and audio tinkerer focused on native macOS utilities, kernel & OpenCore engineering, browser-native 64-bit audio DSP, and music production.
+<h2 align="center">ConradZn</h2>
 
----
+<p align="center">
+  Native macOS utilities, kernel extensions &amp; OpenCore engineering · Prague
+</p>
 
-## ✦ Prism Design — macOS Suite
+<p align="center">
+  <a href="https://ploma.studio">PLOMA Studio</a> ·
+  <a href="https://conradzn.github.io/Skalea/">Skalea</a> ·
+  <a href="https://github.com/ConradZn?tab=repositories">Repositories</a> ·
+  <a href="https://buymeacoffee.com/ieu8wenfjg">Support</a>
+</p>
 
-**Prism Design** is the shared visual language behind my native macOS apps and project pages: matte obsidian surfaces (`#090909`), pure-white macOS 27 dark-tile iconography, Geist typography with subtle Pearl Opal refraction accents, standalone Swift/SwiftUI binaries without Electron, and built-in **16-language localization** with automatic macOS language/region detection.
+<br/>
+
+### Featured Projects
 
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/Moshi">
-        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Moshi icon" /><br/>
-        <strong>Moshi</strong>
-      </a>
-      </p>
-      <p>Lightweight floating app launcher for macOS. Fast GPU animations, Light &amp; Dark mode, no Dock dot or menu bar clutter.</p>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/Veil">
-        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Veil icon" /><br/>
-        <strong>Veil</strong>
-      </a>
-      </p>
-      <p>Hide stubborn menu bar icons with a checkbox (zero gaps) and make the macOS 12–15 menu bar transparent.</p>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/Glyph">
-        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Glyph icon" /><br/>
-        <strong>Glyph</strong>
-      </a>
-      </p>
-      <p>Native macOS icon customizer with Classic &amp; macOS 26/27 squircle shapes, SIP-safe Dock launchers, and 1-click SSV system &amp; bulk packs.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/Moshi/">Website</a> · <a href="https://github.com/ConradZn/Moshi/releases">Download</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/Veil/">Website</a> · <a href="https://github.com/ConradZn/Veil/releases">Download</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/Glyph/">Website</a> · <a href="https://github.com/ConradZn/Glyph/releases">Download</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/Skalea">
-        <img src="https://raw.githubusercontent.com/ConradZn/Skalea/main/assets/icon-macos.png?v=18" width="92" height="92" alt="Skalea icon" /><br/>
+      <a href="https://github.com/ConradZn/Skalea">
+        <img src="https://raw.githubusercontent.com/ConradZn/Skalea/main/assets/icon-macos.png?v=18" width="64" height="64" alt="Skalea" /><br/>
         <strong>Skalea</strong>
       </a>
-      </p>
-      <p>First and only open-source Lilu kext (<code>Skalea.kext</code>) &amp; native app for true 1:1 non-Retina fractional HiDPI (1.125×–1.75×) with zero 2× upscaling.</p>
+      <p>Native 1:1 non-Retina fractional HiDPI Lilu kext (<code>1.125×–1.875×</code>) and app for macOS Tahoe. Zero 2× supersampling.</p>
+      <a href="https://conradzn.github.io/Skalea/">Site</a> · <a href="https://github.com/ConradZn/Skalea/releases/latest">Release</a>
     </td>
     <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/Aera">
-        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-macos.png?v=16" width="92" height="92" alt="Aera icon" /><br/>
-        <strong>Aera</strong>
+      <a href="https://github.com/ConradZn/Glyph">
+        <img src="https://raw.githubusercontent.com/ConradZn/Glyph/main/assets/icon-macos.png?v=16" width="64" height="64" alt="Glyph" /><br/>
+        <strong>Glyph</strong>
       </a>
-      </p>
-      <p>Zero-delay double-tap-to-drag for macOS &amp; OpenCore touchpads — instant 0 ms release in the style of Windows Precision Touchpad.</p>
+      <p>Native macOS icon customizer with SIP-safe Dock launchers and 1-click SSV system icon packs.</p>
+      <a href="https://conradzn.github.io/Glyph/">Site</a> · <a href="https://github.com/ConradZn/Glyph/releases/latest">Release</a>
     </td>
     <td align="center" valign="top" width="33%">
-      <p>
-        <a href="https://github.com/ConradZn/LenSMC">
-        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-macos.png?v=16" width="92" height="92" alt="LenSMC icon" /><br/>
+      <a href="https://github.com/ConradZn/LenSMC">
+        <img src="https://raw.githubusercontent.com/ConradZn/LenSMC/main/assets/icon-macos.png?v=16" width="64" height="64" alt="LenSMC" /><br/>
         <strong>LenSMC</strong>
       </a>
-      </p>
-      <p>Custom <code>LenSMC.kext</code> and native Lenovo companion app for Battery Conservation, Rapid Charge, DYTC thermals, FnLock, and hardware HUD.</p>
+      <p>Lenovo SMC kext and native app for 65+ models: battery conservation, thermal profiles, FnLock, and HUD.</p>
+      <a href="https://conradzn.github.io/LenSMC/">Site</a> · <a href="https://github.com/ConradZn/LenSMC/releases/latest">Release</a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/Skalea/">Website</a> · <a href="https://github.com/ConradZn/Skalea/releases">Download</a>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ConradZn/Aera">
+        <img src="https://raw.githubusercontent.com/ConradZn/Aera/main/assets/icon-macos.png?v=16" width="64" height="64" alt="Aera" /><br/>
+        <strong>Aera</strong>
+      </a>
+      <p>Instant <code>0 ms</code> double-tap-to-drag release for macOS and OpenCore precision touchpads.</p>
+      <a href="https://conradzn.github.io/Aera/">Site</a> · <a href="https://github.com/ConradZn/Aera/releases/latest">Release</a>
     </td>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/Aera/">Website</a> · <a href="https://github.com/ConradZn/Aera/releases">Download</a>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ConradZn/Moshi">
+        <img src="https://raw.githubusercontent.com/ConradZn/Moshi/main/assets/icon-macos.png?v=16" width="64" height="64" alt="Moshi" /><br/>
+        <strong>Moshi</strong>
+      </a>
+      <p>Minimal native floating Applications launcher for macOS with Light &amp; Dark mode and zero clutter.</p>
+      <a href="https://conradzn.github.io/Moshi/">Site</a> · <a href="https://github.com/ConradZn/Moshi/releases/latest">Release</a>
     </td>
-    <td align="center" width="33%">
-      <a href="https://conradzn.github.io/LenSMC/">Website</a> · <a href="https://github.com/ConradZn/LenSMC/releases">Download</a>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ConradZn/Veil">
+        <img src="https://raw.githubusercontent.com/ConradZn/Veil/main/assets/icon-macos.png?v=16" width="64" height="64" alt="Veil" /><br/>
+        <strong>Veil</strong>
+      </a>
+      <p>Hide stubborn menu bar icons with a checkbox and enable a clean transparent menu bar on macOS.</p>
+      <a href="https://conradzn.github.io/Veil/">Site</a> · <a href="https://github.com/ConradZn/Veil/releases/latest">Release</a>
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-## What I Work On
+### More Work
 
-- **Native macOS Utilities:** Small SwiftUI & AppKit tools built without Electron or bloated runtimes, tested on macOS Monterey through Sequoia & Tahoe.
-- **Audio DSP & Music Production:** Creator of **[PLOMA Studio](https://ploma.studio)** — 64-bit browser audio mastering, WebGPU neural resynthesis, and track rescue running locally in RAM with zero uploads.
-- **Kernel Drivers & OpenCore:** Maintaining laptop OpenCore EFI configurations, ACPI/SSDT patches, and C++ IOKit/Lilu kexts that keep non-Apple hardware running modern macOS reliably.
-- **System Tinkering:** Low-level LaunchAgent fixes, SSV/SIP workflows, and custom OS optimizations that extend hardware longevity.
+| Project | Description |
+| :--- | :--- |
+| **[PLOMA Studio](https://ploma.studio)** | Browser-native 64-bit audio DSP and music production workspace. |
+| **[IdeaPad S540 OpenCore EFI](https://github.com/ConradZn/Lenovo-Ideapad-S540-OpenCore-EFI)** | OpenCore `1.0.9-dev` EFI builds for macOS 26 Tahoe (with Skalea) &amp; 15 Sequoia. Full SIP, zero OCLP. |
+| **[PrismTV](https://github.com/ConradZn/PrismTV)** | Standalone Liquid Glass home launcher for Google TV &amp; Android TV. |
+| **[macOS Bluetooth Wakeup Fix](https://github.com/ConradZn/GUIDE-macOS-Bluetooth-Wakeup-Fix-Hackintosh)** | Zero-dependency LaunchAgent fixing Hackintosh Bluetooth dropouts after sleep. |
 
----
-
-## Featured Projects
-
-- **[PLOMA Studio](https://ploma.studio)** — Browser-native 64-bit audio mastering, 44.1 kHz WebGPU neural resynthesis, and AI track rescue with instant 24-bit WAV export and zero cloud uploads.
-- **[PrismTV](https://github.com/ConradZn/PrismTV)** — Standalone Liquid Glass home launcher for Google TV & Android TV with a 6-app concentric dock, auto-hiding top bar, and optional 1080p rotating TMDB trailers at 60 fps.
-- **[Moshi](https://github.com/ConradZn/Moshi)** — Fast floating app launcher for macOS with live folder watching, Light/Dark mode, and smooth 60 FPS scrolling.
-- **[Veil](https://github.com/ConradZn/Veil)** — Checkbox menu bar icon hider with zero empty gaps and a true Retina transparent menu bar for macOS 12–15 Sequoia.
-- **[Skalea](https://github.com/ConradZn/Skalea)** — The first and only open-source Lilu kext (`Skalea.kext`) in the Hackintosh community for true 1:1 native-framebuffer fractional HiDPI scaling (`1.125×–1.75×`) with zero 2× upscaling.
-- **[Glyph](https://github.com/ConradZn/Glyph)** — Fast icon customization for apps, folders, external drives, SIP-safe Apple Dock wrappers, SSV bulk icon packs, and system app cleanup.
-- **[Aera](https://github.com/ConradZn/Aera)** — Eliminates macOS's sticky ~500 ms drag-release delay on Apple and OpenCore touchpads, with linear cursor curves.
-- **[LenSMC](https://github.com/ConradZn/LenSMC)** — Lenovo hardware control suite (`LenSMC.app` + `LenSMC.kext`) with 65+ model detection and localized on-screen hardware overlays.
-- **[Lenovo IdeaPad S540 OpenCore EFI](https://github.com/ConradZn/Lenovo-Ideapad-S540-OpenCore-EFI)** — Dual OpenCore `1.0.8` EFI builds for macOS 15 Sequoia & macOS 26 Tahoe (full SIP, no OCLP).
-- **[macOS Bluetooth Wakeup Fix](https://github.com/ConradZn/GUIDE-macOS-Bluetooth-Wakeup-Fix-Hackintosh)** — Lightweight LaunchAgent fix resolving Hackintosh Bluetooth crashes and dropouts after boot or sleep.
-- **[Toshiba Portégé Z30T-B OpenCore EFI](https://github.com/ConradZn/Toshiba-Portege-Z30T-B-OpenCore-EFI)** — OpenCore EFI build bringing modern macOS to Portégé Z30T-B hardware.
-
----
-
-## Technologies & Tools
-
-- **Languages & UI:** Swift, SwiftUI, AppKit, C++ / IOKit (macOS KEXTs), JavaScript / TypeScript, Bash
-- **Audio & Browser Compute:** Web Audio API, WebAssembly (WASM), WebGPU, 64-bit Float DSP
-- **Bootloaders & macOS Internals:** OpenCore, ACPI / SSDT, LaunchAgents, SIP & SSV tooling
-- **Platforms & Music:** macOS (Sequoia 15 / Tahoe 26), Linux, Android, Windows · PLOMA Studio, Dead Division, FL Studio
-
----
-
-> *"Keeping hardware fast and alive, one native tool at a time."*
+<br/>
 
 <p align="center">
-  <strong><a href="https://ploma.studio">PLOMA Studio</a></strong> ·
-  <strong><a href="https://github.com/ConradZn/PrismTV">PrismTV</a></strong> ·
-  <strong><a href="https://conradzn.github.io/Moshi/">Moshi</a></strong> ·
-  <strong><a href="https://conradzn.github.io/Veil/">Veil</a></strong> ·
-  <strong><a href="https://conradzn.github.io/Glyph/">Glyph</a></strong> ·
-  <strong><a href="https://conradzn.github.io/Skalea/">Skalea</a></strong> ·
-  <strong><a href="https://conradzn.github.io/Aera/">Aera</a></strong> ·
-  <strong><a href="https://conradzn.github.io/LenSMC/">LenSMC</a></strong> ·
-  <strong><a href="https://github.com/ConradZn?tab=repositories">All Repositories</a></strong>
+  <code>Swift</code> · <code>SwiftUI</code> · <code>AppKit</code> · <code>C++ / IOKit</code> · <code>OpenCore &amp; ACPI</code> · <code>WebAssembly / DSP</code>
 </p>
 
+<br/>
+
 <p align="center">
-  <a href="https://buymeacoffee.com/ieu8wenfjg"><img src="https://raw.githubusercontent.com/ConradZn/ConradZn/main/assets/bmc-readme-banner.png?v=16" width="820" alt="Support ConradZn on Buy Me a Coffee" /></a>
+  <a href="https://buymeacoffee.com/ieu8wenfjg">
+    <img src="./assets/bmc-readme-banner.png?v=16" width="560" alt="Support ConradZn on Buy Me a Coffee" />
+  </a>
 </p>
