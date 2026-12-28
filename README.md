@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ConradZn/LenSMC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/lensmc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/lensmc-light.svg" /><img src="./assets/cards/lensmc-dark.svg" width="49%" alt="LenSMC" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ConradZn/Aera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/aera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/aera-light.svg" /><img src="./assets/cards/aera-dark.svg" width="49%" alt="Aera" /></picture></a>
+  <a href="https://github.com/ConradZn/LenSMC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/lensmc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/lensmc-light.svg" /><img src="./assets/cards/lensmc-dark.svg" width="49%" alt="LenSMC" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ConradZn/Aera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/aera-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/aera-light.svg?v=2" /><img src="./assets/cards/aera-dark.svg?v=2" width="49%" alt="Aera" /></picture></a>
 </p>
 
 <p align="center">

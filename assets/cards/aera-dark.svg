@@ -5,20 +5,21 @@
       <stop offset="55%" stop-color="#0b0c13"/>
       <stop offset="100%" stop-color="#08090f"/>
     </linearGradient>
-    <radialGradient id="cglow-aera-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(170 120)">
-      <stop offset="0%" stop-color="#2ee894" stop-opacity="0.44"/>
-      <stop offset="42%" stop-color="#18a8ff" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#3b3fa8" stop-opacity="0"/>
+    <radialGradient id="cglow-aera-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(178 126)">
+      <stop offset="0%" stop-color="#18f0b8" stop-opacity="0.46"/>
+      <stop offset="38%" stop-color="#10d4b8" stop-opacity="0.26"/>
+      <stop offset="68%" stop-color="#1296c8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0b4860" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cspot-aera-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(48 48)">
-      <stop offset="0%" stop-color="#8effc8" stop-opacity="0.55"/>
-      <stop offset="65%" stop-color="#2ee894" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2ee894" stop-opacity="0"/>
+    <radialGradient id="cspot-aera-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(50 50)">
+      <stop offset="0%" stop-color="#7affdc" stop-opacity="0.56"/>
+      <stop offset="62%" stop-color="#18e0b0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#18e0b0" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="irim-aera-dark" x1="47" y1="19" x2="47" y2="75" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8effc8" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#2ee894" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#2ee894" stop-opacity="0.46"/>
+      <stop offset="0%" stop-color="#5ce8ff" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#18e0b4" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#32f09a" stop-opacity="0.58"/>
     </linearGradient>
     <filter id="ishad-aera-dark" x="0" y="0" width="110" height="110" filterUnits="userSpaceOnUse">
       <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#03040a" flood-opacity="0.78"/>

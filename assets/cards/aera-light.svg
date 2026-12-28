@@ -4,9 +4,10 @@
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#f4f6fc"/>
     </linearGradient>
-    <radialGradient id="cglow-aera-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(160 115)">
-      <stop offset="0%" stop-color="#2ee894" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2ee894" stop-opacity="0"/>
+    <radialGradient id="cglow-aera-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 47) scale(165 120)">
+      <stop offset="0%" stop-color="#14d8a6" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#12b8d4" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#12b8d4" stop-opacity="0"/>
     </radialGradient>
     <filter id="ishad-aera-light" x="0" y="0" width="110" height="110" filterUnits="userSpaceOnUse">
       <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#22267a" flood-opacity="0.28"/>
