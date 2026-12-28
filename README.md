@@ -1,8 +1,4 @@
 <p align="center">
-  <a href="https://github.com/ConradZn?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/hero-light.svg" /><img src="./assets/cards/hero-dark.svg" width="100%" alt="ConradZn — Native macOS utilities &amp; kexts" /></picture></a>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sec-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/sec-projects-light.svg" /><img src="./assets/cards/sec-projects-dark.svg" width="100%" alt="Featured Projects" /></picture>
 </p>
 
