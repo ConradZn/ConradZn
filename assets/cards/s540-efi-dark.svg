@@ -5,8 +5,8 @@
       <stop offset="100%" stop-color="#0e1117"/>
     </linearGradient>
     <radialGradient id="mglow-mini-s540-efi-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26 24) scale(110 64)">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7c82ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7c82ff" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="mclip-mini-s540-efi-dark">
       <rect x="0.5" y="0.5" width="421" height="93" rx="16"/>
@@ -20,7 +20,7 @@
   </g>
   <rect x="0.5" y="0.5" width="421" height="93" rx="16" stroke="#262b36" stroke-width="1"/>
 
-  <circle cx="28" cy="34" r="4.5" fill="#60a5fa"/>
+  <circle cx="28" cy="34" r="4.5" fill="#8288ff"/>
   <text x="41" y="39" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.3" fill="#f4f6fb">IdeaPad S540 EFI</text>
 
   <rect x="327.6" y="20" width="74.4" height="23" rx="11.5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
