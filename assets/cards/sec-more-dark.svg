@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="34" viewBox="0 0 860 34" fill="none">
+  <defs>
+    <linearGradient id="line-dark" x1="99" y1="17" x2="700" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262b36" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#262b36" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <text x="4" y="21" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.1" fill="#6e7787">MORE WORK</text>
+  <line x1="104.6" y1="17" x2="691.8" y2="17" stroke="url(#line-dark)" stroke-width="1"/>
+  <text x="856" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.6" fill="#6e7787">STUDIO · EFI · TV</text>
+</svg>
