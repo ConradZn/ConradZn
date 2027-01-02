@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/ConradZn/Skalea"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/skalea-dark.png?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/skalea-light.png?v=6" /><img src="./assets/cards/skalea-dark.png?v=6" width="49%" alt="Skalea" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ConradZn/WUF"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/wuf-dark.png?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/wuf-light.png?v=6" /><img src="./assets/cards/wuf-dark.png?v=6" width="49%" alt="WUF" /></picture></a>
+  <a href="https://github.com/ConradZn/Skalea"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/skalea-dark.png?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/skalea-light.png?v=7" /><img src="./assets/cards/skalea-dark.png?v=7" width="49%" alt="Skalea" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ConradZn/WUF"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/wuf-dark.png?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/wuf-light.png?v=6" /><img src="./assets/cards/wuf-dark.png?v=6" width="49%" alt="WUF" /></picture></a>
 </p>
 
 <p align="center">
